@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-wood-900: #181310;
+  --color-wood-800: #231710;
+  --color-wood-700: #3F2A1D;
+  --color-wood-500: #8D6A4F;
+  --color-wood-300: #C8B9A8;
+  --color-wood-200: #D9CFC3;
+  --color-wood-100: #ECE5DC;
+  --color-wood-50: #FAF8F5;
+}
+
+:root {
+  --har-bg: #FAF8F5;
+  --har-surface: #F4F0EA;
+  --har-soft: #ECE5DC;
+  --har-card: #FFFFFF;
+  --har-accent: #3F2A1D;
+  --har-accent-dark: #231710;
+  --har-ink: #181310;
+  --har-muted: #60534A;
+  --har-border: #D9CFC3;
+  --har-logo-accent: #B78C5B;
+  --har-footer-bg: #1A1411;
+  --har-button-text: #FFFFFF;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    background-color: var(--har-bg);
+    color: var(--har-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+.har-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.har-depth-layer-sm {
+  transform: translateZ(12px);
+}
+
+.har-depth-layer-md {
+  transform: translateZ(22px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
